@@ -1,43 +1,188 @@
-// Replace this file for each new reading. Five categories, five clues per category.
+// Replace this file to update the question bank.
 window.READING_GAME = {
-  title: "Places We Call Home",
-  subtitle: "The Book of Unknown Americans · Cristina Henríquez",
-  categories: [
-    { name: "Mayor and Family", clues: [
-      {points:100, question:"How old was Mayor when his family moved from Panamá to the United States?", answer:"He was less than one year old.", evidence:"Paragraph 1: Enrique was four, but Mayor was still a baby."},
-      {points:200, question:"What two obstacles originally kept the Toro family from visiting Panamá?", answer:"Plane tickets were expensive, and Rafael feared losing his job if he took time off.", evidence:"Paragraph 6: The family could not easily afford tickets, and Rafael knew he could be replaced."},
-      {points:300, question:"Why does Rafael cancel the trip to his high school reunion?", answer:"His former classmate mocks him as an American who thinks he is superior, making Rafael feel unwelcome.", evidence:"Paragraphs 10–12: The classmate calls him gringo royalty; Rafael questions whether they still belong."},
-      {points:400, question:"How does Celia keep Panamá present in the family's everyday life after the reunion is canceled? Give two examples.", answer:"She connects everyday experiences to memories of Panamá, such as mosquito bites, rice, or crossing a bridge.", evidence:"Paragraph 21: She recalls gallo pinto, the Bridge of the Americas, and the ferry from Taboga."},
-      {points:500, question:"Why is Rafael's decision to take the family to Cape Henlopen meaningful, even though it is not Panamá?", answer:"He recognizes Celia's homesickness and tries to comfort her by recreating a small part of the home she misses.", evidence:"Paragraph 27: He takes them to the beach; Celia says it almost feels like a little piece of Panamá."}
-    ]},
-    { name: "Belonging", clues: [
-      {points:100, question:"Which country does Mayor say he feels more connected to while growing up?", answer:"The United States; he feels more American than anything.", evidence:"Paragraph 3."},
-      {points:200, question:"How do the students at Mayor's school make him feel excluded?", answer:"They taunt him about his Panamanian background and tell him to go back through the canal.", evidence:"Paragraph 3: Their comments challenge his right to identify as American."},
-      {points:300, question:"What does Rafael mean when he says, 'Maybe we don't belong there anymore after all'?", answer:"He fears that people in Panamá now see his family as outsiders because they live in the United States.", evidence:"Paragraphs 10–12: His former classmate treats him as though he is a wealthy American visitor."},
-      {points:400, question:"How do the apartment residents demonstrate a sense of community after the national tragedy? Give two examples.", answer:"They check on neighbors, open their doors, share news and translations, and gather to pray.", evidence:"Paragraphs 24–25: The residents gather, visit one another, and participate in prayer circles."},
-      {points:500, question:"Compare Mayor's experience at school with Rafael's experience talking to his former classmate. What do both reveal about belonging?", answer:"Both are treated as outsiders by people in places they identify with. Belonging depends partly on how others accept them, not just where they live or were born.", evidence:"Paragraphs 3 and 10–12."}
-    ]},
-    { name: "Cultural Identity", clues: [
-      {points:100, question:"In what country was Mayor born?", answer:"Panamá.", evidence:"Paragraph 2: Rafael reminds Mayor of his birthplace."},
-      {points:200, question:"What does Rafael mean when he tells Mayor that Panamá is 'in your bones'?", answer:"He believes Mayor's Panamanian heritage remains part of his identity, even if Mayor does not remember living there.", evidence:"Paragraphs 1–3."},
-      {points:300, question:"What cultural tradition does Rafael express when he dances with Celia during Gloria's phone call?", answer:"He dances merengue, expressing a cultural connection and sharing a joyful moment with Celia.", evidence:"Paragraph 7: He performs goofy merengue moves in the kitchen."},
-      {points:400, question:"How does becoming a U.S. citizen fail to resolve the family's questions about cultural identity?", answer:"Citizenship changes their legal status, but they still have ties to Panamá and face uncertainty about how others see them.", evidence:"Paragraphs 3, 5 and 12: Mayor faces taunts and Rafael later questions whether they belong in Panamá."},
-      {points:500, question:"Compare Gustavo's declaration of American identity with Mayor's uncertainty about his identity. How do their responses differ?", answer:"Gustavo declares himself fully American after the tragedy, while Mayor struggles to claim American identity or feel connected to Panamá.", evidence:"Paragraphs 3 and 25: Gustavo writes that he is 100 percent American."}
-    ]},
-    { name: "Vocabulary", clues: [
-      {points:100, question:"In paragraph 1, Enrique 'reminisced' about Panamá. What does reminisced mean?", answer:"Remembered and talked about past experiences.", evidence:"Paragraph 1: Enrique recalls childhood sights and activities."},
-      {points:200, question:"In paragraph 4, Panamá is described as 'ravaged.' What does ravaged mean in context?", answer:"Severely damaged or devastated.", evidence:"Paragraph 4: The family's hearts keep breaking, and they hope the country will be rebuilt."},
-      {points:300, question:"In paragraph 6, Rafael is on the 'low end of the food chain.' What does this figurative expression mean?", answer:"He has little power or job security in his workplace and can easily be replaced.", evidence:"Paragraph 6: He worries about asking for vacation."},
-      {points:400, question:"In paragraph 21, Rafael's anger has 'simmered down.' What does this expression mean?", answer:"His anger has gradually lessened or calmed.", evidence:"Paragraph 21: The family begins discussing a return trip again."},
-      {points:500, question:"In paragraph 27, the beach is described as 'barren.' What does the word suggest, and how does it affect the mood?", answer:"Barren means empty or lacking growth. It creates a bleak, desolate mood that contrasts with Celia's warm memories of Panamá.", evidence:"Paragraph 27: The snowy beach is colorless and compared to the moon."}
-    ]},
-    { name: "Themes", clues: [
-      {points:100, question:"Which major theme is shown when Celia longs to see her sister Gloria again?", answer:"Family connection: separation from loved ones can create longing.", evidence:"Paragraphs 9, 21 and 22."},
-      {points:200, question:"What do Celia's memories of food, bridges, and places in Panamá suggest about the meaning of home?", answer:"Home is connected to personal memories and meaningful everyday experiences, not just a physical location.", evidence:"Paragraph 21: Ordinary experiences trigger memories of Panamá."},
-      {points:300, question:"Why is it difficult for Mayor to claim either an American or a Panamanian identity? What theme does this develop?", answer:"He feels American but faces rejection, and he has little personal memory of Panamá. This develops the theme of cultural identity and belonging.", evidence:"Paragraph 3."},
-      {points:400, question:"How does the family's experience of danger in the United States challenge their original reason for moving there?", answer:"They sought a safer life, but the tragedy makes Celia question whether any place can guarantee safety.", evidence:"Paragraphs 4 and 24: Celia asks where they can go after this."},
-      {points:500, question:"Explain the theme developed by the final lines, 'But one beach isn't every beach. And one home isn't every home.'", answer:"A new place can offer beauty and comfort, but it cannot fully replace the unique memories, relationships, and experiences of another home.", evidence:"Paragraph 27: Cape Henlopen reminds Celia of Panamá but also emphasizes how far the family has come."}
-    ]}
+  "title": "Places We Call Home",
+  "subtitle": "The Book of Unknown Americans · Cristina Henríquez",
+  "categories": [
+    {
+      "name": "Mayor and Family",
+      "clues": [
+        {
+          "points": 100,
+          "question": "How old was Mayor when he moved to the United States?",
+          "answer": "Less than one year old",
+          "evidence": "Paragraph 1: Mayor was less than a year old."
+        },
+        {
+          "points": 200,
+          "question": "Whose wedding did the Toro family miss?",
+          "answer": "Tía Gloria's wedding",
+          "evidence": "Paragraph 7: Gloria married Esteban in Boquete."
+        },
+        {
+          "points": 300,
+          "question": "What position was Rafael promoted to after working as a dishwasher?",
+          "answer": "Line cook",
+          "evidence": "Paragraph 4: Rafael became a line cook."
+        },
+        {
+          "points": 400,
+          "question": "What occasion finally persuaded Rafael to plan another trip to Panamá?",
+          "answer": "Celia's birthday",
+          "evidence": "Paragraph 22: Celia’s birthday was September 22."
+        },
+        {
+          "points": 500,
+          "question": "What item could Celia not bring herself to return after the reunion trip was canceled?",
+          "answer": "Her new dress",
+          "evidence": "Paragraph 21: Celia could not bring herself to return the dress."
+        }
+      ]
+    },
+    {
+      "name": "Belonging",
+      "clues": [
+        {
+          "points": 100,
+          "question": "Which country's identity does Mayor feel more connected to?",
+          "answer": "The United States",
+          "evidence": "Paragraph 3: Mayor feels more American than anything."
+        },
+        {
+          "points": 200,
+          "question": "What did Mayor's classmates tell him to go back through?",
+          "answer": "The Panama Canal",
+          "evidence": "Paragraph 3: His classmates taunt him about his Panamanian background and the canal."
+        },
+        {
+          "points": 300,
+          "question": "What mocking nickname did Rafael's former classmate give him?",
+          "answer": "Gringo (foreigner) royalty",
+          "evidence": "Paragraph 10: The former classmate sarcastically refers to Rafael as gringo royalty."
+        },
+        {
+          "points": 400,
+          "question": "What group activity did Benny organize after the national tragedy?",
+          "answer": "Prayer circles",
+          "evidence": "Paragraph 25: Benny leads prayer circles in his living room."
+        },
+        {
+          "points": 500,
+          "question": "What did Rafael fear about his family's place in Panamá after the reunion phone call?",
+          "answer": "They no longer belonged there",
+          "evidence": "Paragraph 12: Rafael questions whether the family still belongs in Panamá."
+        }
+      ]
+    },
+    {
+      "name": "Cultural Identity",
+      "clues": [
+        {
+          "points": 100,
+          "question": "In which country was Mayor born?",
+          "answer": "Panamá",
+          "evidence": "Paragraphs 1–2: Rafael reminds Mayor that he was born in Panamá."
+        },
+        {
+          "points": 200,
+          "question": "Where does Rafael figuratively say Mayor's Panamanian identity exists?",
+          "answer": "In his bones",
+          "evidence": "Paragraph 2: Rafael describes Mayor’s heritage as being in his bones."
+        },
+        {
+          "points": 300,
+          "question": "What type of dance does Rafael perform in the kitchen?",
+          "answer": "Merengue",
+          "evidence": "Paragraph 7: Rafael breaks into merengue moves."
+        },
+        {
+          "points": 400,
+          "question": "What dish does Celia remember eating at El Trapiche?",
+          "answer": "Gallo pinto",
+          "evidence": "Paragraph 21: Celia remembers gallo pinto at her favorite restaurant."
+        },
+        {
+          "points": 500,
+          "question": "As you think about patriotism, how does Gustavo describe his nationality in his letter to the army?",
+          "answer": "100 percent American",
+          "evidence": "Paragraph 25: Gustavo declares himself 100 percent American."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary",
+      "clues": [
+        {
+          "points": 100,
+          "question": "“My mom stood in the kitchen ... baffled.” What does baffled mean?",
+          "answer": "Confused or puzzled",
+          "evidence": "Paragraph 13: Celia asks what just happened."
+        },
+        {
+          "points": 200,
+          "question": "“He reminisced about walking down the street with my mom.” What does reminisced mean?",
+          "answer": "Remembered past experiences",
+          "evidence": "Paragraph 1: Enrique recalls his childhood in Panamá."
+        },
+        {
+          "points": 300,
+          "question": "“The country was so ravaged that their hearts never stopped breaking.” What does ravaged mean?",
+          "answer": "Severely damaged or destroyed",
+          "evidence": "Paragraph 4: The parents hope Panamá will be rebuilt."
+        },
+        {
+          "points": 400,
+          "question": "“But my dad wasn’t swayed.” What does swayed mean?",
+          "answer": "Persuaded to change his mind",
+          "evidence": "Paragraph 20: Celia cannot persuade Rafael to go."
+        },
+        {
+          "points": 500,
+          "question": "“Everything was so colorless and barren that it looked like the moon.” What does barren mean?",
+          "answer": "Empty or lacking plant life",
+          "evidence": "Paragraph 27: The snow-covered beach looks lifeless."
+        }
+      ]
+    },
+    {
+      "name": "Themes",
+      "clues": [
+        {
+          "points": 100,
+          "question": "Theme: Family bonds can endure across distance. Which phone conversation demonstrates this?",
+          "answer": "The call about Gloria's wedding",
+          "evidence": "Paragraph 7: The family shares laughter with Gloria over the phone."
+        },
+        {
+          "points": 200,
+          "question": "Theme: Everyday experiences can bring back memories of home. What reminds Celia of the Bridge of the Americas?",
+          "answer": "Driving over a bridge",
+          "evidence": "Paragraph 21: Crossing a bridge reminds Celia of Panamá."
+        },
+        {
+          "points": 300,
+          "question": "Theme: Others’ rejection can complicate cultural identity. What conflict does Mayor experience at school?",
+          "answer": "Taunted for his Panamanian heritage",
+          "evidence": "Paragraph 3: His classmates reject his American identity and mock his heritage."
+        },
+        {
+          "points": 400,
+          "question": "Theme: Family members seek comfort in difficult times. What does Celia do with her sons after the September 11 tragedy?",
+          "answer": "Hugs them throughout the day",
+          "evidence": "Paragraph 24: Celia stays close to her sons and repeatedly hugs them."
+        },
+        {
+          "points": 500,
+          "question": "Theme: A new home cannot fully replace an old one. Which scene best demonstrates this?",
+          "answer": "The Cape Henlopen beach visit",
+          "evidence": "Paragraph 27: The beach recalls Panamá but cannot replace it."
+        }
+      ]
+    }
   ],
-  final: {category:"Places We Call Home", question:"How do Mayor and Celia show that the places we call home shape who we are in different ways? Use evidence from two different parts of the reading.", answer:"Mayor feels American but struggles with rejection and his limited memories of Panamá. Celia carries her memories of Panamá into her life in the United States and longs for her family. Both show that identity is shaped by memories, relationships, experiences, and acceptance.", evidence:"Paragraph 3 and paragraphs 21 or 27. Accept other well-supported interpretations."}
+  "final": {
+    "category": "Places We Call Home",
+    "question": "What two forces pull the Toro parents in opposite directions after emigrating?",
+    "answer": "Memories of home in Panamá; new life in America.",
+    "evidence": "Paragraph 4: The parents are torn between looking back and embracing the life they created in the United States."
+  }
 };
